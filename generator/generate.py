@@ -148,6 +148,8 @@ def main() -> int:
     out_countries = args.out / "countries"
     out_countries.mkdir(parents=True, exist_ok=True)
     index_countries = {}
+    # Validate everything before writing anything, so a failed build never
+    # leaves a half-written output tree.
     for cc in sorted(by_country):
         for net in by_country[cc]:
             for bad in FORBIDDEN_NETWORKS:
@@ -155,6 +157,8 @@ def main() -> int:
                     raise SystemExit(
                         f"special-use range in source data for {cc}: {net}"
                     )
+
+    for cc in sorted(by_country):
         agg = sorted(
             ipaddress.collapse_addresses(by_country[cc]),
             key=lambda n: (int(n.network_address), n.prefixlen),
