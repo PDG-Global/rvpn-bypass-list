@@ -8,15 +8,17 @@ tunnel. The data those decisions are based on lives here in the open:
 - **Generator** — builds per-country IP range lists from the five regional
   internet registry (RIR) delegation files. Deterministic: the same source
   snapshots always produce byte-identical output.
-- **Source manifest** — every published list names the exact source snapshots
-  (with SHA-256) it was built from.
-- **Signed lists** — each list is signed (Ed25519) by PDG Global Limited. The
-  apps verify the signature and a monotonically increasing version before
-  using a downloaded list, and fall back to the bundled copy if verification
-  fails.
+- **Source manifest** — every published list will name the exact source
+  snapshots (with SHA-256) it was built from.
+- **Signed lists** — each list will be signed (Ed25519) by PDG Global
+  Limited. The apps will verify the signature and a monotonically increasing
+  version before using a downloaded list, and fall back to the bundled copy
+  if verification fails.
 - **Public key + verification guide** — anyone can check a list themselves.
 
 ## Verify a list yourself
+
+Once the first list is published:
 
 1. Download a list and its signature from this repository.
 2. Rebuild it: run the generator against the source snapshots named in the
