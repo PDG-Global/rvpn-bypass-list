@@ -1,0 +1,97 @@
+# Commercial License for the rVPN bypass list
+
+## Dual Licensing Overview
+
+The rVPN bypass list is dual-licensed under:
+
+1. **AGPL-3.0** (GNU Affero General Public License v3.0) - for open source use
+2. **Commercial License** - for proprietary use
+
+This dual licensing model allows us to keep the rVPN bypass list open source while also supporting businesses that need to integrate the rVPN bypass list into proprietary products or services without the obligations of the AGPL.
+
+## When You Need a Commercial License
+
+You **MUST** obtain a commercial license if you:
+
+- Use the rVPN bypass list in a proprietary product or service
+- Distribute the rVPN bypass list as part of a closed-source application
+- Provide the rVPN bypass list as a managed service without releasing your modifications under AGPL
+- Cannot comply with the AGPL's source code disclosure requirements
+- Need warranty, indemnification, or professional support
+
+## AGPL Requirements (Without Commercial License)
+
+Under the AGPL, you MUST:
+
+- Release your complete source code to users who interact with your rVPN bypass list deployment
+- License your entire application under AGPL-3.0 or later
+- Provide clear attribution to PDG Global Limited and the rVPN bypass list project
+- State your modifications prominently
+
+## Commercial License Benefits
+
+A commercial license from PDG Global Limited provides:
+
+### Legal Rights
+- Use the rVPN bypass list in proprietary applications without AGPL obligations
+- Modify the rVPN bypass list without disclosing source code
+- Distribute the rVPN bypass list as part of closed-source products
+- Provide the rVPN bypass list as a service without source disclosure
+
+### Professional Support
+- Priority email support
+- Security patches and critical fixes
+- Technical consultation
+- Custom feature development
+
+### Warranty and Indemnification
+- Limited warranty on software functionality
+- Indemnification against IP infringement claims
+- Legal protection for your use of the rVPN bypass list
+
+## Contact for Commercial Licensing
+
+**PDG Global Limited**
+- Website: https://pdg-global.com
+- Email: license@pdg-global.com
+- Address: Hong Kong SAR
+
+Please include in your inquiry:
+- Your company name and location
+- Intended use case
+- Expected scale (users, servers, locations)
+- Any specific requirements or customizations needed
+
+## Frequently Asked Questions
+
+### Q: Can I evaluate the rVPN bypass list commercially before purchasing a license?
+A: Yes. You may evaluate the rVPN bypass list for up to 30 days under the AGPL. If you decide to use it commercially beyond evaluation, you must either comply with AGPL requirements or purchase a commercial license.
+
+### Q: Does the commercial license cover future versions?
+A: Standard commercial licenses include updates for one year. Extended update coverage is available.
+
+### Q: Can I switch from AGPL to commercial later?
+A: Yes. You can purchase a commercial license at any time. Your previous AGPL compliance obligations are satisfied by the license purchase.
+
+### Q: What happens if I stop paying for commercial support?
+A: You retain your commercial license rights to the versions you received. However, you lose access to updates, support, and new versions unless you comply with AGPL requirements.
+
+### Q: Can I contribute to the rVPN bypass list if I have a commercial license?
+A: Absolutely! We encourage all users to contribute improvements back to the open source project. Contributors retain their copyright but grant PDG Global Limited the right to license their contributions under both AGPL and commercial terms.
+
+## Contributing Back
+
+Even with a commercial license, we encourage you to:
+
+- Report bugs and security issues
+- Suggest feature improvements
+- Contribute non-core modifications back to the open source project
+- Participate in the rVPN bypass list community
+
+## About PDG Global Limited
+
+PDG Global Limited is a Hong Kong-based technology company focused on privacy-enhancing technologies and secure communications infrastructure. the rVPN bypass list represents our commitment to providing genuinely private networking solutions for individuals and organizations worldwide.
+
+---
+
+*This document does not constitute a legal agreement. Specific license terms will be provided in the executed commercial license agreement.*
