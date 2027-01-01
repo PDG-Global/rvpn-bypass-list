@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "file": "delegated-apnic-latest",
+      "serial": "20270101",
+      "start_date": "19830613",
+      "end_date": "20261231",
+      "sha256": "fc06d8b97c17c05e05de362e634061dfcbdd5cc2cbf683475bdc45bc1072b3d0",
+      "ipv4_records": 58578
+    },
+    {
+      "file": "delegated-arin-extended-latest",
+      "serial": "1798725624061",
+      "start_date": "19700101",
+      "end_date": "20261231",
+      "sha256": "92269e7532f85a60a4df26eb3ac9645504f21b7834f55c574f4af47cc2884d86",
+      "ipv4_records": 77809
+    },
+    {
+      "file": "delegated-ripencc-latest",
+      "serial": "1798757999",
+      "start_date": "19700101",
+      "end_date": "20261231",
+      "sha256": "5f199f5d8a4bf9c5f65b115de94bf96cd8505138c619be5faaa6b82acc45785d",
+      "ipv4_records": 101279
+    },
+    {
+      "file": "delegated-lacnic-latest",
+      "serial": "20261231",
+      "start_date": "19870101",
+      "end_date": "20261230",
+      "sha256": "337bd043146a6ad26dfac69f5a36629fc6a9fdb60f1345367ccea10938cfe3eb",
+      "ipv4_records": 20790
+    },
+    {
+      "file": "delegated-afrinic-latest",
+      "serial": "20270101",
+      "start_date": "00000000",
+      "end_date": "20270101",
+      "sha256": "b31a62c09ae2e76297ed8d63fbd87d1f8471770377cab106fc7ea39d40783692",
+      "ipv4_records": 5562
+    }
+  ]
+}
