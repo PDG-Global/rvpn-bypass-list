@@ -1,0 +1,48 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # actions/checkout v4
+        with:
+          fetch-depth: 0
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s signing -p 'test_*.py' -v
+
+      # Advisory only: compares base.sha..head.sha on pull_request; client-side version check is authoritative.
+      - name: Check index.json version increase on pull request
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet "$BASE_SHA" "$HEAD_SHA" -- index.json; then
+            echo "index.json unchanged; skipping version check"
+            exit 0
+          fi
+          if ! git cat-file -e "$HEAD_SHA:index.json" 2>/dev/null; then
+            echo "error: index.json was deleted in pull request" >&2
+            exit 1
+          fi
+          tmpdir="$(mktemp -d)"
+          trap 'rm -rf "$tmpdir"' EXIT
+          if git cat-file -e "$BASE_SHA:index.json" 2>/dev/null; then
+            git show "$BASE_SHA:index.json" > "$tmpdir/base-index.json"
+            base_arg="$tmpdir/base-index.json"
+          else
+            base_arg="-"
+          fi
+          git show "$HEAD_SHA:index.json" > "$tmpdir/candidate-index.json"
+          python3 signing/check_version_bump.py --base "$base_arg" --candidate "$tmpdir/candidate-index.json"
