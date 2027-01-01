@@ -14,7 +14,9 @@ tunnel. The data those decisions are based on lives here in the open:
   Limited. The apps will verify the signature and a monotonically increasing
   version before using a downloaded list, and fall back to the bundled copy
   if verification fails.
-- **Public key + verification guide** — anyone can check a list themselves.
+- **Public key + verification guide** — anyone can check a list themselves;
+  see [VERIFICATION.md](VERIFICATION.md) for the pinned `current` and `next` public
+  keys, signature format, and rebuild steps.
 
 ## Verify a list yourself
 

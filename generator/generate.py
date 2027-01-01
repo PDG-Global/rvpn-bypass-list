@@ -11,7 +11,8 @@
 #
 # Outputs:
 #   <out>/countries/<CC>.json        one file per country code (sorted ranges)
-#   <out>/index.json                 {"type": "rvpn-bypass-list", "version": N,
+#   <out>/index.json                 {"type": "rvpn-bypass-list", "format": 1,
+#                                     "version": N,
 #                                     "countries": {"CC": {"ranges": n, "sha256": …}}}
 #   <out>/manifest.json              source file names + sha256 + record counts
 #
@@ -55,6 +56,7 @@ FORBIDDEN_NETWORKS = [
         "172.16.0.0/12",    # private
         "192.0.0.0/24",     # IETF protocol assignments
         "192.0.2.0/24",     # TEST-NET-1
+        "192.88.99.0/24",    # deprecated 6to4 relay anycast (RFC 7526)
         "192.168.0.0/16",   # private
         "198.18.0.0/15",    # benchmarking
         "198.51.100.0/24",  # TEST-NET-2
@@ -175,6 +177,7 @@ def main() -> int:
 
     index = {
         "type": "rvpn-bypass-list",
+        "format": 1,
         "version": args.version,
         "countries": index_countries,
     }
